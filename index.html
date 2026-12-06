@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arpan — BCA (Honours) &amp; Frontend Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="brand-logo" aria-label="Arpan Home">
+        <span class="monogram">AR</span>
+        <span>Arpan</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">Overview</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#architecture">CSS Architecture</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle color theme" title="Switch Light / Dark Mode">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button id="menuToggle" class="icon-btn" aria-label="Open navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" role="navigation" aria-label="Mobile Navigation">
+      <a href="#about">Overview</a>
+      <a href="#projects">Projects</a>
+      <a href="#architecture">CSS Architecture</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bento CSS Grid Hero -->
+    <section id="about" class="hero-section">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="bento-card bento-intro">
+            <div>
+              <span class="status-badge">
+                <span class="pulse-dot"></span>
+                BCA (Honours) • Responsive UI Developer
+              </span>
+              <h1 class="hero-title">
+                Hi, I’m <span>Arpan</span>. I craft fluid, modern web architectures.
+              </h1>
+              <p class="hero-subtitle">
+                Focused on semantic HTML5, two-dimensional CSS Grid layouts, Flexbox component systems, and dynamic custom-property theming that adapts cleanly from mobile screens to wide desktop displays.
+              </p>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn-primary">Explore Projects</a>
+              <button type="button" class="btn-secondary" id="copyEmailHero">
+                Copy Email
+              </button>
+            </div>
+          </article>
+
+          <aside class="bento-card bento-profile">
+            <p class="card-label">Academic &amp; Location</p>
+            <ul class="meta-list">
+              <li class="meta-item">
+                <span class="meta-key">Name</span>
+                <span class="meta-val">Arpan</span>
+              </li>
+              <li class="meta-item">
+                <span class="meta-key">Degree</span>
+                <span class="meta-val">BCA (Honours)</span>
+              </li>
+              <li class="meta-item">
+                <span class="meta-key">Location</span>
+                <span class="meta-val">West Bengal, India</span>
+              </li>
+              <li class="meta-item">
+                <span class="meta-key">Email</span>
+                <span class="meta-val mono email-text">Arpanjana240@gmail.com</span>
+              </li>
+            </ul>
+          </aside>
+
+          <aside class="bento-card bento-skills">
+            <p class="card-label">Core Frontend Stack</p>
+            <div class="skills-wrap">
+              <span class="skill-pill">HTML5 Semantics</span>
+              <span class="skill-pill">CSS3 Grid</span>
+              <span class="skill-pill">Flexbox</span>
+              <span class="skill-pill">CSS Variables</span>
+              <span class="skill-pill">Mobile-First Media Queries</span>
+              <span class="skill-pill">JavaScript (ES6+)</span>
+              <span class="skill-pill">UI/UX Prototyping</span>
+            </div>
+          </aside>
+
+          <div class="bento-card bento-metrics">
+            <p class="card-label">Responsive Engineering Benchmarks</p>
+            <div class="metrics-row">
+              <div class="metric-box">
+                <span class="metric-num">100%</span>
+                <span class="metric-desc">Fluid Breakpoint Coverage</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2D + 1D</span>
+                <span class="metric-desc">Grid &amp; Flexbox Hybrid</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2 Modes</span>
+                <span class="metric-desc">Dynamic Light &amp; Dark Tokens</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">Interactive layouts built with clean semantic markup and zero external CSS frameworks.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="grid">CSS Grid</button>
+            <button class="filter-btn" data-filter="ui">Design System</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="grid">
+            <div class="project-preview">
+              <span class="mono preview-code accent-1">grid-template-columns: repeat(12, 1fr)</span>
+              <div class="wireframe-bars">
+                <div class="wf-block"></div>
+                <div class="wf-block"></div>
+                <div class="wf-block span-2"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-tag">2D Layout Architecture</span>
+              <h3 class="project-title">Asymmetric Bento Portfolio System</h3>
+              <p class="project-text">
+                Multi-breakpoint bento grid engineered with CSS Grid spans, fluid typography via <code>clamp()</code>, and smooth theme transitions.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span class="tech-chip">CSS Grid</span>
+                <span class="tech-chip">Flexbox</span>
+                <span class="tech-chip">Custom Tokens</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ui">
+            <div class="project-preview">
+              <span class="mono preview-code accent-2">[data-theme="dark"]</span>
+              <div class="wireframe-bars">
+                <div class="wf-block"></div>
+                <div class="wf-block"></div>
+                <div class="wf-block"></div>
+                <div class="wf-block"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Design Tokens &amp; Theming</span>
+              <h3 class="project-title">Modular CSS Component Library</h3>
+              <p class="project-text">
+                Reusable cards, navigation bars, form controls, and pill badges governed by semantic CSS custom properties and accessible contrast ratios.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span class="tech-chip">CSS3 Variables</span>
+                <span class="tech-chip">HTML5</span>
+                <span class="tech-chip">ARIA</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="grid">
+            <div class="project-preview">
+              <span class="mono preview-code accent-1">@media (min-width: 64rem)</span>
+              <div class="wireframe-bars">
+                <div class="wf-block span-2"></div>
+                <div class="wf-block"></div>
+                <div class="wf-block"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Responsive Web App</span>
+              <h3 class="project-title">Academic Coursework &amp; Analytics UI</h3>
+              <p class="project-text">
+                Mobile-first student dashboard layout combining sticky glassmorphic headers, responsive data cards, and adaptive grid tracks.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span class="tech-chip">Mobile-First</span>
+                <span class="tech-chip">CSS Grid</span>
+                <span class="tech-chip">Vanilla JS</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS3 Architecture Breakdown -->
+    <section id="architecture" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">CSS3 &amp; Responsive Architecture</h2>
+            <p class="section-desc">Core architectural decisions powering cross-device adaptability.</p>
+          </div>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-icon">2D</div>
+            <h3 class="project-title mb-sm">CSS Grid Macro Layouts</h3>
+            <p class="project-text">
+              Controls page-level structure across hero bento cards, project galleries, and multi-column contact sections using fractional tracks.
+            </p>
+          </div>
+
+          <div class="arch-card">
+            <div class="arch-icon">1D</div>
+            <h3 class="project-title mb-sm">Flexbox Micro Alignment</h3>
+            <p class="project-text">
+              Handles internal alignment inside navigation bars, button groups, skill tags, and card footers with predictable spacing.
+            </p>
+          </div>
+
+          <div class="arch-card">
+            <div class="arch-icon">📱</div>
+            <h3 class="project-title mb-sm">Mobile-First Queries</h3>
+            <p class="project-text">
+              Base styles target mobile viewports first, progressively enhancing layout complexity at <code>640px</code> and <code>1024px</code> breakpoints.
+            </p>
+          </div>
+
+          <div class="arch-card">
+            <div class="arch-icon">🎨</div>
+            <h3 class="project-title mb-sm">Dynamic Theme Tokens</h3>
+            <p class="project-text">
+              Centralized <code>:root</code> and <code>[data-theme="dark"]</code> variables switch surface elevation, borders, and accents instantaneously.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-desc">Reach out directly via email or test the interactive message payload preview below.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card contact-info-card">
+            <div>
+              <p class="card-label">Direct Contact</p>
+              <h3 class="project-title mb-sm">Connect with Arpan</h3>
+              <p class="project-text">
+                Available for frontend web design collaborations, responsive UI builds, and academic software projects.
+              </p>
+            </div>
+
+            <div class="email-box">
+              <p class="card-label mb-xs">Email Address</p>
+              <p class="mono email-display">Arpanjana240@gmail.com</p>
+              <div class="email-actions">
+                <a href="mailto:Arpanjana240@gmail.com" class="btn-primary btn-sm">Send Email</a>
+                <button type="button" id="copyEmailCard" class="btn-secondary btn-sm">Copy Address</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" class="form-control" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" class="form-control" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="senderMsg">Message</label>
+                <textarea id="senderMsg" rows="3" class="form-control" placeholder="Write your message..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Preview Message Payload</button>
+            </form>
+
+            <pre id="payloadPreview" class="payload-box mono" aria-live="polite">{
+  "to": "Arpanjana240@gmail.com",
+  "status": "Ready for input..."
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © 2026 <strong>Arpan</strong>. Built with Semantic HTML5, CSS Grid &amp; Flexbox.
+      </p>
+      <div class="footer-links">
+        <a href="mailto:Arpanjana240@gmail.com">Arpanjana240@gmail.com</a>
+        <a href="#about">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
